@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "app": "KiraXgram",
+  "enabled": false,
+  "note": "Initial empty configuration; client integration pending."
+}
